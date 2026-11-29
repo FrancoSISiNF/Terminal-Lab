@@ -1,0 +1,18 @@
+id,descripcion,estado,fecha
+
+id,descripcion,estado,fecha
+1,leer el capítulo 8,pendiente,2026-11-28
+2,hacer el capstone,pendiente,2026-11-28
+
+  id,descripcion,estado,fecha
+1,leer el capítulo 8,completada,2026-11-28
+2,hacer el capstone,pendiente,2026-11-28
+
+  id,descripcion,estado,fecha
+1,leer el capítulo 8,completada,2026-11-28
+
+  id,descripcion,estado,fecha
+1,estudiar para el parcial,pendiente,2026-11-25
+2,comprar cuaderno,pendiente,2026-11-26
+3,terminar ejercicios,completada,2026-11-27
+4,repasar apuntes,pendiente,2026-11-28
