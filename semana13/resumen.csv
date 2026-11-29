@@ -1,19 +1,6 @@
-$datos = Import - Csv tareas . csv
- $datos [0]. Descripcion # acceso por nombre de columna
-$datos | Where - Object Estado -eq " pendiente "
- $datos | Group - Object Estado | Select - Object Name , Count
-
- Import - Csv datos . csv - Delimiter ";" # otro separador
- Import - Csv sin - cabecera . csv - Header Id , Nombre , Estado
- # Escribir
- $datos | Export - Csv salida . csv - NoTypeInformation
- $datos | Export - Csv salida . csv - NoTypeInformation - Append
-
- # Construir objetos propios y exportarlos
- $fila = [ PSCustomObject ]@{
- Id = 1
- Descripcion = " Revisar informe "
- Estado = " pendiente "
- Fecha = Get - Date - Format "yyyy -MM -dd"
- }
- $fila | Export - Csv tareas . csv - NoTypeInformation - Append
+"Categoria","Cantidad","Bytes"
+"scripts","10","110"
+"documentos","20","120"
+"imagenes","10","50"
+"registros","10","50"
+"otros","0",""
