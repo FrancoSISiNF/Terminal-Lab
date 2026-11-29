@@ -1,1 +1,21 @@
-a
+=== Sistema ===
+Linux debian 6.1.0-18-amd64 #1 SMP Debian 6.1.76-1 (2024-02-01) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+up 2 hours, 45 minutes
+Mem: total 7.8Gi, used 1.9Gi, free 4.7Gi
+Swap: total 2.0Gi, used 0B, free 2.0Gi
+
+=== Usuario ===
+estudiante
+uid=1000(estudiante) gid=1000(estudiante) grupos=1000(estudiante),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),109(netdev)
+estudiante adm cdrom sudo dip plugdev netdev
+
+=== Disco ===
+S.archivos     Tamaño Usado Disp Montado en
+/dev/sda1        118G   8.2G  104G /
+/dev/sda2        511M   124M  388M /boot/efi
+/dev/sr0         3.8G   3.8G     0 /media/cdrom
+4.0K    .
