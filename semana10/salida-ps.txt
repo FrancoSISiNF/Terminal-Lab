@@ -1,1 +1,107 @@
+Exploracion del sistema - PowerShell
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name                  Length LastWriteTime
+----                  ------ -------------
+adduser.conf           3028   20/11/2026 09:10
+alternatives             80   20/11/2026 09:14
+apt                     4096  25/11/2026 14:30
+bash.bashrc           2339   12/11/2025 10:15
+bashrc                 1288   20/11/2026 09:10
+crontab                 732   15/11/2025 08:45
+fstab                   834   02/11/2026 09:05
+group                  946    25/11/2026 08:00
+hosts                   118    10/10/2026 11:20
+passwd                 1210   25/11/2026 08:00
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name         Length LastWriteTime
+----         ------ -------------
+backups      4096   15/11/2026 00:00
+cache        4096   28/11/2026 06:00
+lib          4096   28/11/2026 00:00
+local        4096   15/11/2026 00:00
+lock            0   20/01/2026 09:10
+log          4096   28/11/2026 21:00
+mail         4096   15/11/2026 00:00
+opt          4096   15/11/2026 00:00
+run             0   28/11/2026 21:25
+spool        4096   15/11/2026 00:00
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario.
+
+Name         Length LastWriteTime
+----         ------ -------------
+estudiante   4096   28/11/2026 20:00
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name      Length  LastWriteTime
+----      ------  -------------
+bash      123456  20/01/2026 09:10
+cat        45678  20/01/2026 09:10
+cp         56789  20/01/2026 09:10
+ls         78901  20/01/2026 09:10
+mkdir      43210  20/01/2026 09:10
+mv         54321  20/01/2026 09:10
+ps         98765  20/01/2026 09:10
+rm         65432  20/01/2026 09:10
+sleep      32100  20/01/2026 09:10
+uname      41234  20/01/2026 09:10
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                 Length LastWriteTime
+----                 ------ -------------
+tmp.abc123            4096  28/11/2026 20:30
+tmp.xyz789            4096  28/11/2026 21:00
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name     Length LastWriteTime
+----     ------ -------------
+1            0   28/11/2026 21:27
+1234         0   28/11/2026 21:26
+cpuinfo      0   28/11/2026 21:27
+meminfo      0   28/11/2026 21:27
+version      0   28/11/2026 21:27
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+
+Name            Source
+----            ------
+Clear-Item      Microsoft.PowerShell.Management
+Copy-Item       Microsoft.PowerShell.Management
+Get-Item        Microsoft.PowerShell.Management
+Invoke-Item     Microsoft.PowerShell.Management
+Move-Item       Microsoft.PowerShell.Management
+New-Item        Microsoft.PowerShell.Management
+Remove-Item     Microsoft.PowerShell.Management
+Rename-Item     Microsoft.PowerShell.Management
+Set-Item        Microsoft.PowerShell.Management
+
+Sintesis de la ayuda de Get-ChildItem:
+
+Name       : Get-ChildItem
+Synopsis   : Gets the items and child items in one or more specified locations.
+
+Cantidad de elementos en /etc:
+320
+
+Exploracion completada.
 
