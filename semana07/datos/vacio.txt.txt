@@ -1,0 +1,4 @@
+Es archivo regular: ./datos/vacio.txt
+-rw-r--r-- 1 estudiante estudiante 0 nov 28 20:50 ./datos/vacio.txt
+0 ./datos/vacio.txt
+(archivo vacio)

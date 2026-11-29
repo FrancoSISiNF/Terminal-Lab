@@ -1,0 +1,2 @@
+Es archivo regular: ./datos/sin-lectura.txt
+Sin permiso de lectura: ./datos/sin-lectura.txt
